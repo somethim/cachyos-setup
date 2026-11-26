@@ -1,0 +1,19 @@
+# Passwords (Superwhisper is installed by bootstrap.sh)
+1password
+# Browsers
+brave-origin-bin
+ladybird-bin
+# Chat and mail
+zapzap
+localsend-bin
+wechat-bin
+slack-desktop
+zoho-mail-desktop
+# Media and writing
+spotify
+typora
+# Games and remote
+heroic-games-launcher-bin
+anydesk-bin
+# Development
+android-studio

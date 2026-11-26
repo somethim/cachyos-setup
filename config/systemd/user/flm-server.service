@@ -1,0 +1,8 @@
+[Unit]
+Description=FastFlowLM model server on the NPU
+
+[Service]
+Environment=FLM_MODEL_PATH=%h/.local/share/flm FLM_SERVE_PORT=52625
+ExecStartPre=/usr/bin/mkdir -p %h/.local/share/flm
+ExecStart=/usr/bin/flm serve qwen3.5:9b
+LimitMEMLOCK=infinity

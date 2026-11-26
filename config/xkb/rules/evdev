@@ -1,0 +1,4 @@
+! include %S/evdev
+
+! option = symbols
+  custom:shift_caps_compose = +custom(shift_caps_compose)

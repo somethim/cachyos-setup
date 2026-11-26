@@ -1,0 +1,117 @@
+# Base tools
+linux-firmware
+amd-ucode
+git
+base-devel
+xdg-user-dirs
+jq
+curl
+rsync
+unrar
+openssh
+# Network, Bluetooth, power, firmware, disks
+networkmanager
+bluez
+bluez-utils
+power-profiles-daemon
+upower
+fwupd
+gvfs
+udisks2
+udiskie
+tailscale
+# Audio
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+rtkit
+pavucontrol
+# Hyprland session
+hyprland
+uwsm
+hypridle
+hyprlock
+hyprpaper
+hyprpicker
+hyprpolkitagent
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+xdg-utils
+polkit
+gnome-keyring
+libsecret
+# Bar, notifications, launcher, terminal
+waybar
+mako
+fuzzel
+kitty
+libnotify
+# Clipboard, screenshots, recording, keys
+wl-clipboard
+cliphist
+grim
+slurp
+wf-recorder
+wtype
+brightnessctl
+playerctl
+pamixer
+# Fonts and icons
+ttf-jetbrains-mono-nerd
+inter-font
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+otf-font-awesome
+adwaita-icon-theme
+papirus-icon-theme
+# Input method (fcitx5 with word completion)
+fcitx5
+fcitx5-gtk
+fcitx5-qt
+fcitx5-nord
+enchant
+hunspell-en_us
+# Fingerprint
+fprintd
+# Command line
+neovim
+btop
+ripgrep
+fd
+fzf
+eza
+bat
+zoxide
+starship
+lazygit
+# Apps: communication, browsers, media
+thunderbird
+discord
+chromium
+torbrowser-launcher
+mpv
+imv
+papers
+calibre
+# Apps: files, system, editors, creative
+nautilus
+sushi
+baobab
+gnome-disk-utility
+gnome-calculator
+system-config-printer
+zed
+blender
+# Games (cachyos-gaming-meta replaces wine and winetricks: Wine, Proton, Winetricks)
+steam
+gamemode
+retroarch
+libretro-melonds
+libretro-mgba
+cachyos-gaming-meta
+# NPU runtime (the amdxdna driver is in the kernel)
+xrt
+xrt-plugin-amdxdna
+fastflowlm

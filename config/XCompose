@@ -1,0 +1,6 @@
+# Personal compose sequences. The packaged ones come first.
+include "%L"
+
+<Multi_key> <space> <n> : "Arbi Kullakshi"
+<Multi_key> <space> <e> : "contact@arbikullakshi.com"
+<Multi_key> <space> <b> : "‎"

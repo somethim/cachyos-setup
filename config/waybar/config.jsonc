@@ -1,0 +1,18 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["tray", "cpu", "memory", "temperature", "pulseaudio", "bluetooth", "network", "battery"],
+  "hyprland/workspaces": { "format": "{id}" },
+  "clock": { "format": "{:%a %d %b  %H:%M}", "tooltip-format": "{calendar}" },
+  "cpu": { "format": "CPU {usage}%", "on-click": "kitty btop" },
+  "memory": { "format": "RAM {percentage}%", "on-click": "kitty btop" },
+  "temperature": { "format": "{temperatureC}°C", "critical-threshold": 85 },
+  "pulseaudio": { "format": "{icon} {volume}%", "format-muted": "muted", "format-icons": { "default": ["", "", ""] }, "on-click": "pavucontrol" },
+  "bluetooth": { "format": " {status}", "format-connected": " {num_connections}", "on-click": "kitty bluetoothctl" },
+  "network": { "format-wifi": " {essid}", "format-ethernet": "wired", "format-disconnected": "offline", "on-click": "kitty nmtui" },
+  "battery": { "format": "{icon} {capacity}%", "format-charging": " {capacity}%", "format-icons": ["", "", "", "", ""], "states": { "warning": 25, "critical": 10 } },
+  "tray": { "spacing": 8 }
+}
